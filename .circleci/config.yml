@@ -36,7 +36,7 @@ orbs:
 executors:
   go:
     docker:
-      - image: cimg/go:1.26.6@sha256:5d257ec542d76847379b4a92e9c5d573fa0ec7c79c494caa53a9aebd813752df
+      - image: cimg/go:1.27.5@sha256:567eb7c44040a809b7e9bea832d147ae89c15d864ea8ef17584a6258a2084890
 
 commands:
   store_results:
